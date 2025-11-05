@@ -6,10 +6,10 @@ import columnReducer from "./slices/columnSlice";
 export const store = configureStore({
   reducer: {
     table: tableReducer,
-    columns: columnReducer,
+    column: columnReducer,
   },
 });
 
 export type RootState = ReturnType<typeof store.getState>;
 export type AppDispatch = typeof store.dispatch;
-export const useAppDispatch = () => useDispatch<AppDispatch>();
+export const useAppDispatch: () => AppDispatch = useDispatch;

@@ -1,0 +1,13 @@
+src/
+  app/
+    page.tsx
+  redux/
+    store.ts
+    slices/
+      tableSlice.ts
+      columnSlice.ts
+  components/
+    Table/
+      DataTable.tsx
+      ManageColumnsModal.tsx
+      TableToolbar.tsx
